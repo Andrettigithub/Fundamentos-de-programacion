@@ -1,9 +1,9 @@
 
-# Proyecto de funciones en Python
+# Actividad 2 Tema 5
 
 ## Descripción
 
-Proyecto que contiene dos módulos de Python:
+Proyecto que contiene dos módulos:
 - matematicas.py: Funciones matemáticas.
 - validaciones.py: Funciones de validación.
 
@@ -23,7 +23,7 @@ Proyecto que contiene dos módulos de Python:
 ## Ejecución
 
 1. Abrir la carpeta del proyecto.
-2. Abrir una terminal.
+2. Abrir la terminal.
 3. Ejecutar el siguiente comando:
 
 python main.py
